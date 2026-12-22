@@ -5,6 +5,18 @@ description: Review Meraki Dashboard Exporter releases, including new collectors
 
 # Changelog
 
+## [4.1.3](https://github.com/rknightion/meraki-dashboard-exporter/compare/v4.1.2...v4.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **image:** patch BusyBox and SQLite and rerun the package upgrade per commit ([#1387](https://github.com/rknightion/meraki-dashboard-exporter/issues/1387)) ([13af690](https://github.com/rknightion/meraki-dashboard-exporter/commit/13af6906e5ad2c76f4b031ba2467b6c2eac57d8d))
+
+
+### Documentation
+
+* refresh documentation for changes since v4.1.2 ([#1391](https://github.com/rknightion/meraki-dashboard-exporter/issues/1391)) ([6760c8e](https://github.com/rknightion/meraki-dashboard-exporter/commit/6760c8edc701d4ce52670a5898d4f19cfad890d7))
+
 ## [4.1.2](https://github.com/rknightion/meraki-dashboard-exporter/compare/v4.1.1...v4.1.2) (2026-12-22)
 
 
